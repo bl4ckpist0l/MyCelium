@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "9a211478035b7c0c",
+    "type": "split",
+    "children": [
+      {
+        "id": "c6d2823e8bacda7a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "039eb4594546888e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10 Notes/Elementos del sexo.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Elementos del sexo"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6d9c3b81b7f9605c",
+    "type": "split",
+    "children": [
+      {
+        "id": "a9c8627816df927b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f36c8f63256ed5d1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "bbfce929f4cc316e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "a54d1f3f6bd8236c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d922c851be670386",
+    "type": "split",
+    "children": [
+      {
+        "id": "99924b0de181fb22",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2e81a8675b01bcc7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "b9e5bebef8f74c20",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "9d52978ec55cbe77",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "6c38f17e4fc46987",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "3e7fcb54890a1092",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          },
+          {
+            "id": "1951a2aef1493801",
+            "type": "leaf",
+            "state": {
+              "type": "infranodus-graph-view",
+              "state": {},
+              "icon": "infranodus-icon"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "omnisearch:Omnisearch": false,
+      "templater-obsidian:Templater": false,
+      "infranodus-graph-view:InfraNodus Graph View": false
+    }
+  },
+  "active": "039eb4594546888e",
+  "lastOpenFiles": [
+    "README.md",
+    "MyCelium/README.md",
+    "MyCelium",
+    "20 Sources/Sobre el Conductismo - B.F. Skinner.md",
+    "10 Notes/Elementos del sexo.md",
+    "Elementos del Sexo.md",
+    "Guide.md",
+    "20 Sources/Sexoterapia Integral - Juan Alvarez Gayou.md",
+    "99 Templates/T-Fuente.md",
+    "99 Templates/T-Puente.md",
+    "99 Templates/T-Concepto.md",
+    "99 Templates/T-Pregunta.md",
+    "99 Templates/T-Idea.md",
+    "99 Templates/Sin título.md",
+    "90 Attachments/Sin título.md",
+    "99 Templates",
+    "90 Attachments/scripts",
+    "90 Attachments/images",
+    "Bienvenido.md",
+    "90 Attachments",
+    "30 Maps",
+    "20 Sources",
+    "10 Notes",
+    "00 Inbox"
+  ]
+}
