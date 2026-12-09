@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "c6d2823e8bacda7a",
+        "id": "31657f8ac4277b5c",
         "type": "tabs",
         "children": [
           {
-            "id": "039eb4594546888e",
+            "id": "342039b05790d788",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10 Notes/Elementos del sexo.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Elementos del sexo"
+              "title": "Nueva pestaña"
             }
           }
         ]
@@ -175,13 +171,23 @@
               "state": {},
               "icon": "infranodus-icon"
             }
+          },
+          {
+            "id": "397a461f23e2acde",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -194,19 +200,28 @@
       "bases:Crear nueva base": false,
       "omnisearch:Omnisearch": false,
       "templater-obsidian:Templater": false,
-      "infranodus-graph-view:InfraNodus Graph View": false
+      "infranodus-graph-view:InfraNodus Graph View": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "039eb4594546888e",
+  "active": "f36c8f63256ed5d1",
   "lastOpenFiles": [
+    "20 Sources/Incognito - David Eagleman.md",
     "README.md",
+    "20 Sources/Sin nombre",
+    "Guide.md",
+    "10 Notes/Hemisferectomía.md",
+    "10 Notes/Es cierto que el cerebro está dividido en áreas con un funcionamiento exclusivo.md",
+    "10 Notes/Elementos del sexo.md",
+    "20 Sources/Sobre el Conductismo - B.F. Skinner.md",
+    "20 Sources/Una red viva. La historia interna de nuestro cerebro - David Eagleman.md",
+    "90 Attachments/images/Cerebral_hemisphere_-_animation.gif",
+    "20 Sources/Sexoterapia Integral - Juan Alvarez Gayou.md",
     "MyCelium/README.md",
     "MyCelium",
-    "20 Sources/Sobre el Conductismo - B.F. Skinner.md",
-    "10 Notes/Elementos del sexo.md",
     "Elementos del Sexo.md",
-    "Guide.md",
-    "20 Sources/Sexoterapia Integral - Juan Alvarez Gayou.md",
     "99 Templates/T-Fuente.md",
     "99 Templates/T-Puente.md",
     "99 Templates/T-Concepto.md",
